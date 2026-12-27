@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffcf3">
+  <title>Letter W · ABCs with Ms Reham</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body data-letter="w">
+  <a class="skip" href="#lesson">Skip to lesson</a>
+  <aside class="sidebar" aria-label="Letter navigation">
+    <span class="sidebar-title">Letters</span>
+    <nav class="alphabet" aria-label="Choose a letter" id="alphabet"></nav>
+  </aside>
+  <main id="lesson">
+    <div class="page-top"><button class="menu-toggle" type="button" aria-label="Choose a letter" aria-haspopup="dialog"><span class="burger-icon" aria-hidden="true"><span></span><span></span><span></span></span></button><h1>Ww</h1></div>
+    <div class="lesson-layout">
+      <section class="picture-card" aria-label="Illustrated vocabulary sheet"><img id="sheet" src="assets/pages/w.webp" alt="Letter W illustrated vocabulary sheet" width="893" height="1263"><div class="picture-hotspots"></div></section>
+      <aside class="lesson-sidebar">
+        <section class="listen-card" aria-label="Voice note"><div id="audio-area"></div><label class="repeat"><input id="repeat" type="checkbox"> Repeat</label></section>
+        <section class="word-card" aria-label="English and Arabic words"><ol id="words"></ol></section>
+      </aside>
+    </div>
+    <nav class="page-navigation" aria-label="Previous and next letter"><a id="previous"></a><span id="page-position"></span><a id="next"></a></nav>
+  </main>
+  <dialog id="letter-menu" aria-label="Choose a letter"><div class="menu-top"><span>Letters</span><button class="menu-close" type="button" aria-label="Close menu"><span class="close-icon" aria-hidden="true"></span></button></div><nav class="mobile-alphabet" aria-label="Choose a letter"></nav></dialog>
+</body>
+</html>
