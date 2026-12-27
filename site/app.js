@@ -59,7 +59,7 @@
     hotspots.forEach((button, wordId) => button.classList.toggle('is-playing', wordId === id));
   }
   async function start(word = null) {
-    const source = word ? `assets/audio/${key}/${word.id}.mp3` : `assets/audio/${key}.mp3`;
+    const source = word ? `assets/audio/${key}/${word.id}.mp3?v=${word.version || ""}` : `assets/audio/${key}.mp3?v=${lesson.version || ""}`;
     if (word && currentWord === word.id && !audio.paused) { audio.pause(); return; }
     audio.pause();
     isAll = !word;
@@ -96,8 +96,8 @@
   ['play', 'pause', 'ended', 'timeupdate', 'loadedmetadata', 'durationchange'].forEach(event => audio.addEventListener(event, update));
   audio.addEventListener('error', () => { error.hidden = false; });
   if (lesson.audio) {
-    audio.src = `assets/audio/${key}.mp3`;
-    selectedSource = `assets/audio/${key}.mp3`;
+    audio.src = `assets/audio/${key}.mp3?v=${lesson.version || ""}`;
+    selectedSource = `assets/audio/${key}.mp3?v=${lesson.version || ""}`;
   } else {
     all.disabled = true;
     play.disabled = true;
